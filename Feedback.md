@@ -1,1 +1,1 @@
-Checkout to branch `feedback` (pull request pending) and run the command `rake notes:custom ANNOTATION=NOTE` to see instructor feedback for the project.
+Switch to branch `feedback` (pull request pending) and run the command `rake notes:custom ANNOTATION=NOTE` to see instructor feedback for the project.
